@@ -8,7 +8,7 @@ import "@rainbow-me/rainbowkit/styles.css";
 
 const config = getDefaultConfig({
   appName: "Funny Num",
-  projectId: process.env.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID || "demo-project-id",
+  projectId: "a]24f195f5de92f39c4cc2c5e6d28c713d",
   chains: [sepolia],
   ssr: true,
 });
