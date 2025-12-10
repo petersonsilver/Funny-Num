@@ -86,7 +86,7 @@ export default function Home() {
             transition={{ delay: 0.5 }}
           >
             <span className="inline-block w-2 h-2 rounded-full bg-carnival-green animate-pulse" />
-            100% On-Chain • Zero Knowledge
+            100% On-Chain
           </motion.div>
 
           {/* Connect / Play Button */}
