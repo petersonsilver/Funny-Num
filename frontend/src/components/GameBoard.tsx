@@ -93,7 +93,7 @@ export function GameBoard() {
       try {
         const decrypted = await decryptResult(
           CONTRACT_ADDRESS,
-          resultHandle as bigint,
+          resultHandle as unknown as bigint,
           address,
           walletClient
         );
